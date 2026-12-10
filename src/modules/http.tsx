@@ -125,7 +125,7 @@ export function Page() {
           </div>
         </section>
 
-        <section class="panel">
+        <section class="panel fill">
           <h2>生のリクエスト / レスポンス</h2>
           <div class="split">
             <div>

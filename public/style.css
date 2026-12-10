@@ -221,6 +221,37 @@ button.primary {
   margin-top: 0;
 }
 
+/* 右のパネルは高さが揃うので、コードブロックをカード下部まで伸ばす */
+.panel.fill {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 2カラム時は左のフォームの高さをカードの高さに合わせる（中身は pre がスクロール） */
+@media (min-width: 900px) {
+  .panel.fill {
+    contain: size;
+  }
+}
+
+.panel.fill > .split {
+  flex: 1;
+  min-height: 0;
+}
+
+.panel.fill .split > div {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.panel.fill .split pre.code {
+  flex: 1;
+  height: 0;
+  min-height: 0;
+  max-height: none;
+}
+
 .error {
   color: var(--red);
   background: #fef2f2;
