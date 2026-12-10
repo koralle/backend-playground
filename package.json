@@ -1,0 +1,36 @@
+{
+  "name": "backend-playground",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "バックエンドの基礎概念を動かしながら観察するローカル学習Playground",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "@hono/zod-openapi": "^1.6.4",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
+    "@opentelemetry/instrumentation-pg": "^0.79.1",
+    "@opentelemetry/resources": "^3.1.2",
+    "@opentelemetry/sdk-node": "^0.302.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0",
+    "bullmq": "^6.7.13",
+    "hono": "^5.0.1",
+    "ioredis": "^6.1.1",
+    "pg": "^8.23.1",
+    "swagger-ui-dist": "^5.36.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}
